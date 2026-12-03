@@ -52,13 +52,3 @@
 ```
 
     
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/MostafaOkasha/MostafaOkasha/main/profile-summary-card-output/transparent/4-productive-time.svg)
-```
-
-    
